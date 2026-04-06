@@ -1,0 +1,8 @@
+This alone gives you modularity without adding complexity.
+What each package does
+|  |  |  | 
+| ui |  | MainActivityHomeScreenSettingsScreen | 
+| data |  | UserRepositoryPreferencesStore | 
+| domain |  | SaveNoteUseCaseGetDailySummaryUseCase | 
+| util |  | DateFormatterLogger | 
+

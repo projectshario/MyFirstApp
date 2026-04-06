@@ -1,0 +1,44 @@
+# === ANDROID / JAVA ===
+*.class
+*.apk
+*.ap_
+*.dex
+*.o
+*.so
+
+# === GRADLE ===
+.gradle/
+build/
+**/build/
+!gradle-wrapper.jar
+
+# === LOCAL CONFIG ===
+local.properties
+*.keystore
+*.jks
+
+# === ANDROID STUDIO / INTELLIJ ===
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# === LOGS ===
+*.log
+
+# === CACHE ===
+.cxx/
+captures/
+.externalNativeBuild/
+
+# === OS FILES ===
+.DS_Store
+Thumbs.db
+
+# === ANDROID TEST OUTPUT ===
+/app/release/
+/app/debug/
+
+# === KOTLIN / JAVA ===
+/kotlin/
